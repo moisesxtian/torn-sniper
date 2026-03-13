@@ -1342,7 +1342,7 @@ function App() {
           </section>
         </div>
       )}
-      <footer className="footer-credit">Created by HyxChan</footer>
+      <footer className="footer-credit">Tracker Created by HyxChan. Lezgo PAC</footer>
     </main>
   )
 }
