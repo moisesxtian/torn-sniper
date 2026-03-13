@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Inter, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #060b1f;
+  color: #dbe3ff;
+}
+
+#root {
+  min-height: 100vh;
+}
