@@ -1,16 +1,75 @@
-# React + Vite
+# torn-sniper
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+torn-sniper is a small React app bootstrapped with Vite. It provides a minimal frontend for quickly running and testing UI features locally.
 
-Currently, two official plugins are available:
+## Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Project type:** React + Vite
+- **Source:** `src/`
+- **Entry:** `src/main.jsx`
 
-## React Compiler
+## Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Node.js (18+ recommended)
+- npm or yarn
 
-## Expanding the ESLint configuration
+## Install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies from the repository root:
+
+```bash
+npm install
+```
+
+or with yarn:
+
+```bash
+yarn
+```
+
+## Development
+
+Start the development server with hot module replacement:
+
+```bash
+npm run dev
+```
+
+Open http://localhost:5173 (or the port shown) to view the app.
+
+## Build & Preview
+
+Build a production bundle:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Project structure
+
+- `src/` — application sources (components, styles, assets)
+- `public/` — static assets copied to the build
+- `index.html` — Vite entry HTML
+
+## Usage notes
+
+- Edit `src/App.jsx` and `src/main.jsx` to change the app behavior.
+- Static images and files placed in `public/` are served at the site root.
+
+## Contributing
+
+Contributions and fixes are welcome. Please open issues or PRs with a brief description of your change.
+
+## License
+
+This project does not include a license file. Add a `LICENSE` if you want to make the terms explicit.
+
+---
+
+If you want, I can also add a short example usage section, environment variable notes, or a CI script. Tell me which you'd like next.
