@@ -66,10 +66,3 @@ npm run preview
 
 Contributions and fixes are welcome. Please open issues or PRs with a brief description of your change.
 
-## License
-
-This project does not include a license file. Add a `LICENSE` if you want to make the terms explicit.
-
----
-
-If you want, I can also add a short example usage section, environment variable notes, or a CI script. Tell me which you'd like next.
